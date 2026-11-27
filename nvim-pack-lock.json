@@ -4,15 +4,6 @@
       "rev": "759be78d722e306e4a3aac9cc0738f1be86a1ab8",
       "src": "https://github.com/tanvirtin/monokai.nvim"
     },
-    "neo-tree.nvim": {
-      "rev": "1a14083046d96e88e361d1da00761c40d45012f3",
-      "src": "https://github.com/nvim-neo-tree/neo-tree.nvim",
-      "version": "'v3.x'"
-    },
-    "nui.nvim": {
-      "rev": "10fc361835c856ba4233ef5ea135b919bf3dce97",
-      "src": "https://github.com/MunifTanjim/nui.nvim"
-    },
     "nvim-tree.lua": {
       "rev": "69eb0c34ed3d836d5a0d92d913b77dd73b054f2f",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
